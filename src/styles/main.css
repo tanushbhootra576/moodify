@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-secondary/30 rounded-full;
+}
+
+html,
+body {
+  /* Use theme tokens via Tailwind utilities or CSS variables. */
+}
